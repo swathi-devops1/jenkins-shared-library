@@ -1,4 +1,4 @@
 vars/greet.groovy
 def call(string name = 'Devops Engineer') {
-echo "Hello, ${name}! this is from shared Library
+echo "Hello, ${name}! this is from shared Library"
 }
